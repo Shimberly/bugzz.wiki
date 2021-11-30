@@ -24,7 +24,7 @@ Adobe Illustrator for the game assets.
 ## Credits
 Kimberly Muñoz as the game developer.
 
-Miguel Vásquez as the game idea creator.
+Miguel Vásquez as the game idea creator and main tester.
 
 Karen Muñoz as the biology advisor.
 
